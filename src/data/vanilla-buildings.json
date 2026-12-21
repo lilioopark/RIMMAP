@@ -1,0 +1,978 @@
+{
+  "Furniture": [
+    {
+      "defName": "Drape",
+      "label": "drape",
+      "size": "(2,1)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Brazier",
+      "label": "brazier",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2820
+    },
+    {
+      "defName": "AnimalSleepingSpot",
+      "label": "animal sleeping spot",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2035
+    },
+    {
+      "defName": "TorchLamp",
+      "label": "torch lamp",
+      "size": "(1,1)",
+      "uiOrder": 2800
+    },
+    {
+      "defName": "ToyBox",
+      "label": "toy box",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "SchoolDesk",
+      "label": "school desk",
+      "size": "(2,1)",
+      "uiOrder": 2305
+    },
+    {
+      "defName": "BabyDecoration",
+      "label": "baby decoration",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Blackboard",
+      "label": "blackboard",
+      "size": "(2,1)",
+      "uiOrder": ""
+    }
+  ],
+  "Misc": [
+    {
+      "defName": "ShipLandingBeacon",
+      "label": "ship landing beacon",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "MeditationSpot",
+      "label": "meditation spot",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2000
+    },
+    {
+      "defName": "EggBox",
+      "label": "egg box",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2060
+    },
+    {
+      "defName": "OrbitalTradeBeacon",
+      "label": "orbital trade beacon",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "CommsConsole",
+      "label": "comms console",
+      "size": "(3,2)",
+      "uiOrder": 2100
+    },
+    {
+      "defName": "FirefoamPopper",
+      "label": "firefoam popper",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2070
+    },
+    {
+      "defName": "MoisturePump",
+      "label": "moisture pump",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "GroundPenetratingScanner",
+      "label": "ground-penetrating scanner",
+      "size": "(3,3)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "LongRangeMineralScanner",
+      "label": "long-range mineral scanner",
+      "size": "(3, 3)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "PodLauncher",
+      "label": "pod launcher",
+      "size": "(1,2)",
+      "rotatable": true,
+      "uiOrder": 2200
+    },
+    {
+      "defName": "TransportPod",
+      "label": "transport pod",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2200
+    },
+    {
+      "defName": "MultiAnalyzer",
+      "label": "multi-analyzer",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "VitalsMonitor",
+      "label": "vitals monitor",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "ToolCabinet",
+      "label": "tool cabinet",
+      "size": "(2,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "Grave",
+      "label": "grave",
+      "size": "(1,2)",
+      "uiOrder": 2050
+    },
+    {
+      "defName": "Sarcophagus",
+      "label": "sarcophagus",
+      "size": "(1,2)",
+      "uiOrder": 2050
+    },
+    {
+      "defName": "CryptosleepCasket",
+      "label": "cryptosleep casket",
+      "size": "(1,2)",
+      "uiOrder": 2050
+    },
+    {
+      "defName": "MarriageSpot",
+      "label": "marriage spot",
+      "size": "(2,1)",
+      "uiOrder": 2000
+    },
+    {
+      "defName": "PartySpot",
+      "label": "party spot",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2000
+    },
+    {
+      "defName": "CaravanPackingSpot",
+      "label": "caravan hitching spot",
+      "size": "(1,1)",
+      "uiOrder": 2010
+    },
+    {
+      "defName": "PenMarker",
+      "label": "pen marker",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2065
+    }
+  ],
+  "Odyssey": [
+    {
+      "defName": "GravshipHull",
+      "label": "gravship hull",
+      "size": "(1,1)",
+      "uiOrder": 1800
+    },
+    {
+      "defName": "GravFieldExtender",
+      "label": "grav field extender",
+      "size": "(1,1)",
+      "uiOrder": 2300
+    },
+    {
+      "defName": "PilotConsole",
+      "label": "pilot console",
+      "size": "(3, 2)",
+      "rotatable": true,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "SignalJammer",
+      "label": "signal jammer",
+      "size": "(2, 2)",
+      "uiOrder": 2400
+    },
+    {
+      "defName": "GravAnchor",
+      "label": "grav anchor",
+      "size": "(4, 4)",
+      "uiOrder": 2500
+    },
+    {
+      "defName": "PassengerShuttle",
+      "label": "passenger shuttle",
+      "size": "(3,5)",
+      "rotatable": true,
+      "uiOrder": 2600
+    },
+    {
+      "defName": "OrbitalScanner",
+      "label": "orbital scanner",
+      "size": "(2,2)",
+      "uiOrder": 2500
+    },
+    {
+      "defName": "OxygenPump",
+      "label": "oxygen pump",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": 2505
+    },
+    {
+      "defName": "VacBarrier",
+      "label": "vac barrier",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2015
+    }
+  ],
+  "Power": [
+    {
+      "defName": "GravcorePowerCell",
+      "label": "gravcore power cell",
+      "size": "(1, 1)",
+      "uiOrder": 2300
+    },
+    {
+      "defName": "PowerConduit",
+      "label": "power conduit",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2000
+    },
+    {
+      "defName": "PowerSwitch",
+      "label": "power switch",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2010
+    },
+    {
+      "defName": "WoodFiredGenerator",
+      "label": "wood-fired generator",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "ChemfuelPoweredGenerator",
+      "label": "chemfuel powered generator",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "WindTurbine",
+      "label": "wind turbine",
+      "size": "(7,2)",
+      "rotatable": true,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "Battery",
+      "label": "battery",
+      "size": "(1,2)",
+      "uiOrder": 2020
+    },
+    {
+      "defName": "SolarGenerator",
+      "label": "solar generator",
+      "size": "(4,4)",
+      "rotatable": false,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "GeothermalGenerator",
+      "label": "geothermal generator",
+      "size": "(6,6)",
+      "rotatable": false,
+      "uiOrder": 2110
+    },
+    {
+      "defName": "WatermillGenerator",
+      "label": "watermill generator",
+      "size": "(5,6)",
+      "rotatable": true,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "ToxifierGenerator",
+      "label": "toxifier generator",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "BioferriteGenerator",
+      "label": "bioferrite generator",
+      "size": "(3,2)",
+      "rotatable": true,
+      "uiOrder": 2200
+    }
+  ],
+  "[object Object]": [
+    {
+      "defName": "AncientFortifiedWall",
+      "label": "fortified wall",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "AncientBlastDoor",
+      "label": "ancient blast door",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "AncientCryptosleepPod",
+      "label": "ancient cryptosleep pod",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "SanguphageMeetingTorch",
+      "label": "blood torch",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "GrayDoor",
+      "label": "",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "GrayWall",
+      "label": "wall",
+      "size": "(1,1)",
+      "uiOrder": ""
+    }
+  ],
+  "Security": [
+    {
+      "defName": "HunterDroneTrap",
+      "label": "hunter trap",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 30
+    },
+    {
+      "defName": "Sandbags",
+      "label": "sandbags",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 0
+    },
+    {
+      "defName": "Barricade",
+      "label": "barricade",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 10
+    },
+    {
+      "defName": "TrapSpike",
+      "label": "spike trap",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 30
+    },
+    {
+      "defName": "Turret_MiniTurret",
+      "label": "mini-turret",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Turret_FoamTurret",
+      "label": "foam turret",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Turret_RocketswarmLauncher",
+      "label": "rocketswarm launcher",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": ""
+    }
+  ],
+  "Ideology": [
+    {
+      "defName": "SleepAccelerator",
+      "label": "sleep accelerator",
+      "size": "(1,1)",
+      "uiOrder": 2510
+    },
+    {
+      "defName": "BiosculpterPod",
+      "label": "biosculpter pod",
+      "size": "(3,2)",
+      "uiOrder": 2500
+    },
+    {
+      "defName": "NeuralSupercharger",
+      "label": "neural supercharger",
+      "size": "(1, 3)",
+      "uiOrder": 2520
+    },
+    {
+      "defName": "RitualSpot",
+      "label": "ritual spot",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2000
+    },
+    {
+      "defName": "Lectern",
+      "label": "lectern",
+      "size": "(1,1)",
+      "uiOrder": 2020
+    },
+    {
+      "defName": "Reliquary",
+      "label": "reliquary",
+      "size": "(3,2)",
+      "uiOrder": 2040
+    },
+    {
+      "defName": "StylingStation",
+      "label": "styling station",
+      "size": "(3,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "GibbetCage",
+      "label": "gibbet cage",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 3000
+    },
+    {
+      "defName": "LightBall",
+      "label": "lightball",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Loudspeaker",
+      "label": "loudspeaker",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Drum",
+      "label": "drum",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "Skullspike",
+      "label": "skullspike",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 3000
+    },
+    {
+      "defName": "Autobong",
+      "label": "autobong",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": 2110
+    }
+  ],
+  "Joy": [
+    {
+      "defName": "HorseshoesPin",
+      "label": "horseshoes pin",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "HoopstoneRing",
+      "label": "hoopstone ring",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "GameOfUrBoard",
+      "label": "Game-of-Ur board",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "ChessTable",
+      "label": "chess table",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "PokerTable",
+      "label": "poker table",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "BilliardsTable",
+      "label": "billiards table",
+      "size": "(2,3)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "TubeTelevision",
+      "label": "tube television",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "FlatscreenTelevision",
+      "label": "flatscreen television",
+      "size": "(2,1)",
+      "rotatable": true,
+      "uiOrder": ""
+    }
+  ],
+  "Production": [
+    {
+      "defName": "CraftingSpot",
+      "label": "crafting spot",
+      "size": "(1,1)",
+      "uiOrder": 2000
+    },
+    {
+      "defName": "ButcherSpot",
+      "label": "butcher spot",
+      "size": "(1,1)",
+      "uiOrder": 2000
+    },
+    {
+      "defName": "TableSculpting",
+      "label": "art bench",
+      "size": "(3,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "TableButcher",
+      "label": "butcher table",
+      "size": "(3,1)",
+      "uiOrder": 2100
+    },
+    {
+      "defName": "HandTailoringBench",
+      "label": "hand tailor bench",
+      "size": "(3,1)",
+      "uiOrder": 2400
+    },
+    {
+      "defName": "ElectricTailoringBench",
+      "label": "electric tailor bench",
+      "size": "(3,1)",
+      "uiOrder": 2410
+    },
+    {
+      "defName": "FueledSmithy",
+      "label": "fueled smithy",
+      "size": "(3,1)",
+      "uiOrder": 2500
+    },
+    {
+      "defName": "ElectricSmithy",
+      "label": "electric smithy",
+      "size": "(3,1)",
+      "uiOrder": 2510
+    },
+    {
+      "defName": "TableMachining",
+      "label": "machining table",
+      "size": "(3,1)",
+      "uiOrder": 2520
+    },
+    {
+      "defName": "ElectricStove",
+      "label": "electric stove",
+      "size": "(3,1)",
+      "uiOrder": 2120
+    },
+    {
+      "defName": "FueledStove",
+      "label": "fueled stove",
+      "size": "(3,1)",
+      "uiOrder": 2110
+    },
+    {
+      "defName": "TableStonecutter",
+      "label": "stonecutter's table",
+      "size": "(3,1)",
+      "uiOrder": 2300
+    },
+    {
+      "defName": "Brewery",
+      "label": "brewery",
+      "size": "(3,1)",
+      "uiOrder": 2300
+    },
+    {
+      "defName": "DrugLab",
+      "label": "drug lab",
+      "size": "(3,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "ElectricSmelter",
+      "label": "electric smelter",
+      "size": "(3,1)",
+      "uiOrder": 2310
+    },
+    {
+      "defName": "BiofuelRefinery",
+      "label": "biofuel refinery",
+      "size": "(3,2)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "FabricationBench",
+      "label": "fabrication bench",
+      "size": "(5,2)",
+      "uiOrder": 2530
+    },
+    {
+      "defName": "SimpleResearchBench",
+      "label": "simple research bench",
+      "size": "(3,2)",
+      "uiOrder": 2600
+    },
+    {
+      "defName": "HiTechResearchBench",
+      "label": "hi-tech research bench",
+      "size": "(5,2)",
+      "uiOrder": 2610
+    },
+    {
+      "defName": "ElectricCrematorium",
+      "label": "electric crematorium",
+      "size": "(3,2)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "HydroponicsBasin",
+      "label": "hydroponics basin",
+      "size": "(1,4)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "FermentingBarrel",
+      "label": "fermenting barrel",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": 2710
+    },
+    {
+      "defName": "DeepDrill",
+      "label": "deep drill",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": ""
+    },
+    {
+      "defName": "NutrientPasteDispenser",
+      "label": "nutrient paste dispenser",
+      "size": "(3,4)",
+      "uiOrder": 2130
+    },
+    {
+      "defName": "Hopper",
+      "label": "hopper",
+      "size": "(1,1)",
+      "rotatable": true,
+      "uiOrder": 2140
+    }
+  ],
+  "Ship": [
+    {
+      "defName": "Ship_Beam",
+      "label": "ship structural beam",
+      "size": "(2,6)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "Ship_CryptosleepCasket",
+      "label": "ship cryptosleep casket",
+      "size": "(1,2)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "Ship_ComputerCore",
+      "label": "ship computer core",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Ship_Reactor",
+      "label": "ship reactor",
+      "size": "(6,7)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "Ship_Engine",
+      "label": "ship engine",
+      "size": "(3,4)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "Ship_SensorCluster",
+      "label": "sensor cluster",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": ""
+    }
+  ],
+  "Structure": [
+    {
+      "defName": "Wall",
+      "label": "wall",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2000
+    },
+    {
+      "defName": "Fence",
+      "label": "fence",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2020
+    },
+    {
+      "defName": "Column",
+      "label": "column",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 2040
+    }
+  ],
+  "Temperature": [
+    {
+      "defName": "Campfire",
+      "label": "campfire",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "PassiveCooler",
+      "label": "passive cooler",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Heater",
+      "label": "heater",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "Cooler",
+      "label": "cooler",
+      "size": "(1,1)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "Vent",
+      "label": "vent",
+      "size": "(1,1)",
+      "uiOrder": ""
+    }
+  ],
+  "Biotech": [
+    {
+      "defName": "DeathrestCasket",
+      "label": "deathrest casket",
+      "size": "(1,2)",
+      "uiOrder": 2000
+    },
+    {
+      "defName": "BandNode",
+      "label": "band node",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": 2440
+    },
+    {
+      "defName": "GeneExtractor",
+      "label": "gene extractor",
+      "size": "(2, 2)",
+      "uiOrder": 2100
+    },
+    {
+      "defName": "GrowthVat",
+      "label": "growth vat",
+      "size": "(1,2)",
+      "uiOrder": 2200
+    },
+    {
+      "defName": "BurnoutMechlinkBooster",
+      "label": "mechband antenna",
+      "size": "(2,1)",
+      "uiOrder": 2450
+    },
+    {
+      "defName": "MechbandDish",
+      "label": "mechband dish",
+      "size": "(2,2)",
+      "uiOrder": 2460
+    },
+    {
+      "defName": "PollutionPump",
+      "label": "pollution pump",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": ""
+    },
+    {
+      "defName": "WastepackAtomizer",
+      "label": "wastepack atomizer",
+      "size": "(3,2)",
+      "uiOrder": ""
+    },
+    {
+      "defName": "GeneProcessor",
+      "label": "gene processor",
+      "size": "(2, 2)",
+      "rotatable": false,
+      "uiOrder": 2100
+    },
+    {
+      "defName": "MechBooster",
+      "label": "mech booster",
+      "size": "(2,2)",
+      "rotatable": false,
+      "uiOrder": 2420
+    },
+    {
+      "defName": "SubcoreEncoder",
+      "label": "subcore encoder",
+      "size": "(3,2)",
+      "uiOrder": 2430
+    }
+  ],
+  "Anomaly": [
+    {
+      "defName": "ElectricInhibitor",
+      "label": "electric inhibitor",
+      "size": "(1,2)",
+      "uiOrder": 105
+    },
+    {
+      "defName": "ShardInhibitor",
+      "label": "shard inhibitor",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 106
+    },
+    {
+      "defName": "ProximityDetector",
+      "label": "proximity detector",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 500
+    },
+    {
+      "defName": "AtmosphericHeater",
+      "label": "atmospheric heater",
+      "size": "(3,3)",
+      "rotatable": false,
+      "uiOrder": 400
+    },
+    {
+      "defName": "FrenzyInducer",
+      "label": "frenzy inducer",
+      "size": "(1,1)",
+      "rotatable": false,
+      "uiOrder": 600
+    },
+    {
+      "defName": "SleepSuppressor",
+      "label": "sleep suppressor",
+      "size": "(2,1)",
+      "uiOrder": 700
+    },
+    {
+      "defName": "Electroharvester",
+      "label": "electroharvester",
+      "size": "(2,1)",
+      "uiOrder": 110
+    },
+    {
+      "defName": "BioferriteShaper",
+      "label": "bioferrite shaper",
+      "size": "(3,1)",
+      "uiOrder": 300
+    },
+    {
+      "defName": "SerumCentrifuge",
+      "label": "serum lab",
+      "size": "(2,2)",
+      "uiOrder": 300
+    },
+    {
+      "defName": "BioferriteHarvester",
+      "label": "bioferrite harvester",
+      "size": "(1,2)",
+      "uiOrder": 115
+    },
+    {
+      "defName": "PsychicRitualSpot",
+      "label": "psychic ritual spot",
+      "size": "(3, 3)",
+      "rotatable": false,
+      "uiOrder": 200
+    },
+    {
+      "defName": "ShardBeacon",
+      "label": "shard beacon",
+      "size": "(1,1)",
+      "uiOrder": 210
+    }
+  ]
+}
