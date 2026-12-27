@@ -1,17 +1,6 @@
 // 번들러(Vite, Webpack 등)를 사용할 경우:
 import { XMLParser } from 'fast-xml-parser'; 
-type ThingDefRaw = {
-  '@_Abstract'?: string | boolean;
-  designationCategory?: string;
-  defName?: string;
-  label?: string;
-  size?: string;
-  rotatable?: boolean;
-  uiOrder?: string;
-};
-
-type BuildingItem = Omit<ThingDefRaw, 'designationCategory' | '@_Abstract'>;
-
+import type {ThingDefRaw,dataRaw,BuildingsByCategory} from '../src/types/index.ts'
 const options = {
   ignoreAttributes: false,
   attributeNamePrefix: "@_",
@@ -42,11 +31,15 @@ function saveJsonFile(data: unknown, fileName = 'vanilla-buildings.json') {
   URL.revokeObjectURL(url);
 }
 
+const toSize = (raw: string) => {
+  const [w, h] = raw.replace(/[()\s]/g, '').split(',');
+  return {w : w , h : h};
+};
+
 async function loadXml(files:FileList) {
-  const data:Record<string,d[]> = {};
+  const data:BuildingsByCategory = {};
   const fileArr = Array.from(files).filter(f=>f.name.toLowerCase().endsWith('.xml'));
-  for(const f of fileArr){
-    console.log(f.name)
+  for(const f of fileArr){ 
     const xmlText = await f.text();
     const parser = new XMLParser(options);
     const jsonObj = parser.parse(xmlText);
@@ -70,19 +63,19 @@ async function loadXml(files:FileList) {
           item.defName !== undefined &&
           item.defName !== null && 
           String(item.defName).trim() !== ''; //이름이 있는지 확인
-        return !isAbstract && hasDefName; //추상이 아니면서 이름이 있으면 통과
+        const isNeverBuildable = item.building?.neverBuildable //설치 불가능한가? true면 불가능 
+        return !isAbstract && hasDefName && !isNeverBuildable; //추상이 아니면서 이름이 있으면 통과
       })
       .forEach(
-        ({defName, label = '', size = '(1,1)',rotatable,designationCategory,uiOrder = '',}) => {
-          if (designationCategory) {
-            (data[designationCategory] ??= []).push({defName,label,size,rotatable,uiOrder});
+        ({defName, label = '', size = '(1,1)',rotatable,designationCategory,uiOrder}) => {
+          if (typeof designationCategory === 'string') {  
+            (data[designationCategory] ??= []).push({defName,label,size : toSize(size),rotatable,uiOrder : uiOrder?.toString()});
           }
         }
       );
-  } 
+  }  
   saveJsonFile(data, 'vanilla-buildings.json');
   return data;
 }
 
-export {loadXml}
- 
+export {loadXml} 
