@@ -30,12 +30,45 @@ export default function NewMapPlannerPage(){
         itemREf.current?.scrollBy({left: 300, behavior: 'smooth'})
     }
     const itemREf = useRef<HTMLUListElement>(null);
+
+    const canvasRef = useRef<HTMLCanvasElement | null>(null);
+    const offscreenRef = useRef<OffscreenCanvas | null>(null);
+    const workerRef = useRef<Worker | null>(null);
+
+    useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+ 
+    const dpr = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+
+    // 1. 메인 스레드에서 미리 물리 해상도 크기 설정
+    canvas.width = rect.width * dpr;
+    canvas.height = rect.height * dpr;
+    // 1. 캔버스 제어권은 생애 주기 동안 단 한 번만 이전
+    if (!offscreenRef.current) {
+        offscreenRef.current = canvas.transferControlToOffscreen();
+    }
+
+    // 2. 워커 생성 및 기존 OffscreenCanvas 전달
+    const worker = new Worker(new URL("../api/worker.ts", import.meta.url), {
+        type: "module",
+    });
+    workerRef.current = worker;
+
+    worker.postMessage({ canvas: offscreenRef.current ,dpr }, [offscreenRef.current]);
+
+    return () => {
+        worker.terminate();
+        workerRef.current = null;
+    };
+    }, []);
     return(
         <div>
         {/* canvas */}
-        <div className='w-full h-162'>
+        <canvas ref={canvasRef} className='w-full h-162'>
             캔버스
-        </div>
+        </canvas>
         {/* inspacter */}
         {
             isVisible && selected_item ? <Inspacter selected_item = {selected_item}></Inspacter> : <></>
