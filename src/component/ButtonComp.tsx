@@ -1,12 +1,14 @@
 import type { ReactNode } from "react"
-export default function Button({children,text,fontSize,color,onClick}:{children:ReactNode,text:string,fontSize:string|number,color:string,onClick?:()=>void}){
+export default function Button({children,text,fontSize,
+    bgcolor ='#20242D',
+    color,css,onClick}:{children:ReactNode,text:string,fontSize:string|number, bgcolor?:string,css?:string,color:string,onClick?:()=>void}){
     return(
         <button 
-            className={`bg-[#20242D] rounded-[6px] stroke-[#2A2F3A] stroke-1
+            className={`bg-[${bgcolor}] rounded-[6px] stroke-[#2A2F3A] stroke-1
             flex justify-center items-center    
             ${fontSize} text-[${color}]
-            h-full
-            px-4 gap-2
+            ${css}
+            h-10 
         `} 
             onClick={onClick}
         > 

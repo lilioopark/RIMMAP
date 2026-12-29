@@ -43,6 +43,7 @@ export default function Header(){
                     text={'Import Mod XMl'} 
                     fontSize={'text-sm'} 
                     color={'#EFF3F1'}
+                    css={'px-3 gap-2'}
                     onClick={() => fileInputRef.current?.click()}
                     >
                     <img src={upload_icon} alt="upload_icon" 
